@@ -14,6 +14,14 @@
       "size": 2559765,
       "contract": 1,
       "player": "1.19.0"
+    },
+    {
+      "version": "0.1.3",
+      "url": "https://github.com/gcarstoiu/gexis-soloist/releases/download/v0.1.3/soloist-0.1.3.tar.gz",
+      "sha256": "a5061cf52e2858c0b2cdd4dfdb3af8834dc5a6a1bdc688f0869c056b0b1d4865",
+      "size": 2560101,
+      "contract": 1,
+      "player": "1.19.0"
     }
   ]
 }
