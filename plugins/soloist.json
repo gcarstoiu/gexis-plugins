@@ -1,0 +1,19 @@
+{
+  "id": "soloist",
+  "name": "Spotify Soloist",
+  "summary": "Spotify's own receiver: play from the Spotify app on your phone, lossless where your account has it.",
+  "kind": "renderer",
+  "author": "gcarstoiu",
+  "source": "https://github.com/gcarstoiu/gexis-soloist",
+  "licence": "GPL-3.0-or-later",
+  "versions": [
+    {
+      "version": "0.1.2",
+      "url": "https://github.com/gcarstoiu/gexis-soloist/releases/download/v0.1.2/soloist-0.1.2.tar.gz",
+      "sha256": "66bdb42c4e0358a99a148f0e171ad6945dfe2a86f77c6ad50fcf5cfac83d6c7d",
+      "size": 2559765,
+      "contract": 1,
+      "player": "1.19.0"
+    }
+  ]
+}
