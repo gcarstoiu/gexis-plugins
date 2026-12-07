@@ -30,6 +30,14 @@
       "size": 2560165,
       "contract": 1,
       "player": "1.19.0"
+    },
+    {
+      "version": "0.1.8",
+      "url": "https://github.com/gcarstoiu/gexis-soloist/releases/download/v0.1.8/soloist-0.1.8.tar.gz",
+      "sha256": "0701e198bbba3389991690a39a6a749f05a61e116d37af5d19fb93e78c7a0420",
+      "size": 2563970,
+      "contract": 1,
+      "player": "1.20.0"
     }
   ]
 }
