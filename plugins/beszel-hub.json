@@ -23,6 +23,14 @@
       "size": 12187316,
       "contract": 1,
       "player": "1.12.1"
+    },
+    {
+      "version": "0.22.0-1",
+      "url": "https://github.com/gcarstoiu/gexis-beszel/releases/download/v0.22.0-1/beszel-hub-0.22.0-1.tar.gz",
+      "sha256": "5cfb811d183c99ccce3fd816419b4f1f071ba0e7670950b4ef08f1fdcc24849f",
+      "size": 13130544,
+      "contract": 1,
+      "player": "1.12.1"
     }
   ]
 }
